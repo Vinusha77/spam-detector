@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Email Spam Detector</title>
+    <meta name="description" content="Advanced AI-powered heuristic spam detection engine.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>Shield<span class="highlight">Mail</span></h1>
+            <p>Advanced AI-powered heuristic spam detection engine.</p>
+        </header>
+
+        <main class="glass-card">
+            <div class="input-section">
+                <label for="email-input">Paste email content below:</label>
+                <textarea id="email-input" placeholder="e.g., URGENT: You have won a FREE cash prize! Click here..."></textarea>
+                <button id="analyze-btn">
+                    <span class="btn-text">Analyze Email</span>
+                    <div class="spinner" id="spinner"></div>
+                </button>
+            </div>
+
+            <div class="results-section hidden" id="results">
+                <div class="status-badge" id="status-badge">
+                    Checking...
+                </div>
+                
+                <div class="score-container">
+                    <div class="score-label">
+                        <span>Spam Probability Score</span>
+                        <span id="score-text">0%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="score-bar"></div>
+                    </div>
+                </div>
+
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <h3>Detection Reasons</h3>
+                        <ul id="reasons-list"></ul>
+                    </div>
+                    <div class="detail-card">
+                        <h3>Highlighted Content</h3>
+                        <div class="highlighted-text" id="highlighted-text"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
